@@ -1,37 +1,102 @@
-# 🖥️ My Personal Website / 🖥️ Moja osobná stránka
+[![GitHub Pages](https://img.shields.io/github/deployments/peterfromslovakia/peterfromslovakia.github.io/github-pages?label=GitHub%20Pages)](https://peterfromslovakia.github.io/)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Last commit](https://img.shields.io/github/last-commit/peterfromslovakia/peterfromslovakia.github.io)
+![Language](https://img.shields.io/badge/html%20%2F%20css%20%2F%20js-static-orange)
 
-🌍 **Visit my personal website here:**  
-🔗 [peterfromslovakia.github.io](https://peterfromslovakia.github.io/)
-
-This repository hosts my personal website. It is not intended for code sharing, but rather serves as a place where you can learn more about my IT background, experience, and projects.
-
-If you are interested in my work, you can explore my applications here:
-
-## 🌍 My Projects:
-
-- **English Grammar Trainer** – A Windows application for practicing English grammar:  
-  🔗 [Anglická Gramatika](https://peterfromslovakia.github.io/Anglicka-Gramatika-web/)
-
-- **Vocabular** – A Windows application for practicing English vocabulary:  
-  🔗 [Vocabular](https://peterfromslovakia.github.io/vocabular-web/)
+[English](#english) · [Slovensky](#slovensky)
 
 ---
 
-🌍 **Navštívte moju osobnú webstránku:**  
-🔗 [peterfromslovakia.github.io](https://peterfromslovakia.github.io/)
+<a name="english"></a>
+# Peter Obala — Personal Website
 
-Tento repozitár hostuje moju osobnú webovú stránku. Nie je určený na zdieľanie zdrojových kódov, ale slúži ako miesto, kde sa môžete dozvedieť viac o mojich skúsenostiach v oblasti IT.
+**Live:** https://peterfromslovakia.github.io/
 
-Ak vás zaujímajú moje projekty, môžete si ich pozrieť tu:
-
-## 🌍 Moje Projekty:
-
-- **Anglická Gramatika** – Windows aplikácia na precvičovanie anglickej gramatiky:  
-  🔗 [Anglická Gramatika](https://peterfromslovakia.github.io/Anglicka-Gramatika-web/)
-
-- **Vocabular** – Windows aplikácia na precvičovanie anglických slovíčok:  
-  🔗 [Vocabular](https://peterfromslovakia.github.io/vocabular-web/)
+Personal website of Peter Obala, IT specialist with over 22 years of experience in network administration, IT security and DNS filtering.
 
 ---
 
-Thank you for visiting my website! / Ďakujem za návštevu mojej stránky! 😊
+## What is on the site
+
+- Professional background and experience overview
+- List of services: IT infrastructure management, network security, DNS filtering, monitoring, consulting
+- Hobby projects: English Grammar Trainer, Vocabular
+
+---
+
+## Tech stack
+
+- HTML, CSS, JavaScript — static site, no build steps
+- Bootstrap 5, AOS (scroll animations), Typed.js, Swiper, GLightbox
+- Hosted on GitHub Pages
+
+---
+
+## Running locally
+
+```bash
+git clone https://github.com/peterfromslovakia/peterfromslovakia.github.io.git
+cd peterfromslovakia.github.io
+open index.html
+```
+
+---
+
+## Projects
+
+- **English Grammar Trainer** — Windows app for practicing English grammar: [Anglická Gramatika](https://peterfromslovakia.github.io/Anglicka-Gramatika-web/)
+- **Vocabular** — Windows app for practicing English vocabulary: [Vocabular](https://peterfromslovakia.github.io/vocabular-web/)
+
+---
+
+## License
+
+MIT
+
+---
+
+<a name="slovensky"></a>
+# Peter Obala — Osobná webstránka
+
+**Live:** https://peterfromslovakia.github.io/
+
+Osobná webstránka Petra Obalu, IT špecialistu s viac ako 22-ročnými skúsenosťami v správe sietí, IT bezpečnosti a DNS filtrovaní.
+
+---
+
+## Obsah stránky
+
+- Prehľad odborných skúseností a kariéry
+- Zoznam služieb: správa IT infraštruktúry, bezpečnosť sietí, DNS filtrovanie, monitoring, poradenstvo
+- Hobby projekty: Anglická Gramatika, Vocabular
+
+---
+
+## Technológie
+
+- HTML, CSS, JavaScript — statická stránka, žiadne build kroky
+- Bootstrap 5, AOS (animácie pri scrollovaní), Typed.js, Swiper, GLightbox
+- Hosting na GitHub Pages
+
+---
+
+## Spustenie lokálne
+
+```bash
+git clone https://github.com/peterfromslovakia/peterfromslovakia.github.io.git
+cd peterfromslovakia.github.io
+open index.html
+```
+
+---
+
+## Projekty
+
+- **Anglická Gramatika** — Windows aplikácia na precvičovanie anglickej gramatiky: [Anglická Gramatika](https://peterfromslovakia.github.io/Anglicka-Gramatika-web/)
+- **Vocabular** — Windows aplikácia na precvičovanie anglických slovíčok: [Vocabular](https://peterfromslovakia.github.io/vocabular-web/)
+
+---
+
+## Licencia
+
+MIT
